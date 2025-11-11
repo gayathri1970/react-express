@@ -1,0 +1,300 @@
+/* Reset and basic setup */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #e3f2fd, #e1bee7);
+  color: #333;
+}
+
+/* Navbar styling */
+header {
+  background: #3f51b5;
+  color: white;
+  padding: 15px 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+header .container {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  font-size: 1.8rem;
+  letter-spacing: 1px;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  margin-left: 20px;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #ffeb3b;
+}
+
+/* Main layout */
+main {
+  width: 90%;
+  max-width: 1000px;
+  margin: 30px auto;
+  background: white;
+  border-radius: 10px;
+  padding: 20px 30px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Employee cards */
+.employee-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.employee-card {
+  background: #fafafa;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.employee-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 10px rgba(63, 81, 181, 0.3);
+}
+
+.employee-card img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.employee-card h3 {
+  margin: 8px 0;
+  color: #3f51b5;
+}
+
+.employee-card p {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* Form styling */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input {
+  padding: 10px;
+  font-size: 1rem;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 10px;
+  font-size: 1rem;
+  background: #3f51b5;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #303f9f;
+}
+
+footer {
+  text-align: center;
+  margin: 30px 0 10px;
+  font-size: 0.9rem;
+  color: #666;
+}
+/* --- Employee Action Buttons --- */
+.employee-actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.employee-actions a {
+  display: inline-block;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  padding: 6px 12px;
+  border-radius: 6px;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+/* View button */
+.employee-actions a.view {
+  background-color: #1976d2; /* blue */
+}
+.employee-actions a.view:hover {
+  background-color: #1565c0;
+}
+
+/* Edit button */
+.employee-actions a.edit {
+  background-color: #d468bd; /* amber */
+}
+.employee-actions a.edit:hover {
+  background-color: #d468bd;
+}
+.employee-details {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 70vh;
+}
+
+.employee-details .employee-card {
+  background: white;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.employee-details img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+/* ===== Edit Employee Form ===== */
+.edit-employee-container {
+  max-width: 400px;
+  margin: 50px auto;
+  background: #ffffff;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.edit-employee-container h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+}
+
+.edit-employee-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.edit-employee-container input {
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.2s ease;
+}
+
+.edit-employee-container input:focus {
+  outline: none;
+  border-color: #007bff;
+}
+
+.edit-employee-container button {
+  background-color: #007bff;
+  color: white;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 12px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.edit-employee-container button:hover {
+  background-color: #0056b3;
+}
+
+/* Delete button */
+.employee-actions a.delete {
+  background-color: #e53935; /* red */
+}
+.employee-actions a.delete:hover {
+  background-color: #c62828;
+}
+/* ===== Add Employee Form ===== */
+.add-employee-container {
+  max-width: 400px;
+  margin: 50px auto;
+  background: #ffffff;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(63, 81, 181, 0.2);
+  transition: all 0.3s ease;
+}
+
+.add-employee-container:hover {
+  box-shadow: 0 6px 20px rgba(63, 81, 181, 0.3);
+}
+
+.add-employee-container h2 {
+  text-align: center;
+  color: #3f51b5;
+  margin-bottom: 20px;
+  font-size: 1.6rem;
+}
+
+/* Form Layout */
+.add-employee-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Input Fields */
+.add-employee-container input {
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.add-employee-container input:focus {
+  outline: none;
+  border-color: #3f51b5;
+  box-shadow: 0 0 6px rgba(63, 81, 181, 0.3);
+}
+
+/* Submit Button */
+.add-employee-container button {
+  background-color: #a7c7e7;
+  color: #0a3d62;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.add-employee-container button:hover {
+  background-color: #90b6de;
+  transform: scale(1.03);
+}

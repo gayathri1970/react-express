@@ -22,7 +22,7 @@ const AddEmployee = () => {
   };
 
   return (
-    <div>
+    <div className="add-employee-container">
       <h2>Add Employeee</h2>
       <form onSubmit={handleSubmit}>
         <input
