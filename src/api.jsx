@@ -1,4 +1,5 @@
-const API_URL = "https://express-mongo-db-zm79.onrender.com/api/employees";
+const API_URL = "https://express-mongodb-w27s.onrender.com/api/employees";
+
 
 export const getEmployees = async (query = "") => {
   console.log(`${API_URL}${query ? `?${query}` : ""}`);
